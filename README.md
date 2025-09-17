@@ -1,7 +1,8 @@
 ## Activity 03: Programming Concepts + Markdown Practice 
 
-### Overview
-An activity that reinforces basic programming concepts (if statements and loops) while practicing essential markdown formatting. Perfect for students new to both programming and markdown documentation.
+### Task
+
+Complete the TODOs in `adventure.md` markdown file.
 
 > 📖 **Markdown Reference**: You can use this [Markdown Guide](https://www.markdownguide.org/basic-syntax/) to learn formatting as you complete the activity.
 
